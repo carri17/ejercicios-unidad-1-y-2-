@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Estructura HTML y CSS</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <div class="contenedor-general">
+        <header>
+            <h1>Mi Sitio Web</h1>
+        </header>
+        <nav class="menu">
+            <ul>
+                <li><a href="#">Inicio</a></li>
+                <li><a href="#">Servicios</a></li>
+                <li><a href="#">Acerca de</a></li>
+                <li><a href="#">Contacto</a></li>
+            </ul>
+        </nav>
+        <div class="principal">
+            <main class="contenido">
+                <section class="cuadricula">
+                    <div class="caja">semestre 1<imgen origen="activos/img/paisaje.jpg"alt="semestre 1"></div>
+                    <div class="caja">semestre 2<imgen origen="activos/img/login.jpg"alt="semestre 2" ></div>
+                    <div class="caja">semestre 3<imgen origen="activos/img/tablaperiodica.pgn"alt="semestre 3"></div>
+                    <div class="caja">semestre 4<imgen origen="activos/img/curriculum.jpg"alt="semestre 4"></div>
+                    <div class="caja">semestre 5<imgen origen="activos/img/jersey_españa.pgn"alt="semestre 5"></div>
+                    <div class="caja">semestre 6<imgen origen="activos/img/planchatec.jpg"alt="semestre 6"></div>
+                    <div class="caja">semestre 7<imgen origen="activos/img/logo3.jpeg.jpg"alt="semestre 7" ></div>
+                    <div class="caja">semestre 8<iimgen origen="activos/img/semestre8.jpg" alt="semestre 8"></div>
+                </section>
+            </main>
+            <aside class="barra-lateral">
+                <h3>Barra Lateral</h3>
+                <p>Contenido adicional, enlaces o widgets.</p>
+                <button>Acción</button>
+            </aside>
+        </div>
+        <footer>
+            &copy; 2025 Mi Sitio Web. Todos los derechos reservados.
+        </footer>
+    </div>
+</body>
